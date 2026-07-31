@@ -1,6 +1,6 @@
 # Privacy Policy — Cozi
 
-**Effective date:** 2026-07-26
+**Effective date:** 2026-08-01
 **Application:** Cozi — mobile (Android package: `com.cozi.habits`) and desktop (Windows, Microsoft Store)
 **Developer / Contact:** _Cozi App_, _[cozi.developer@gmail.com]_
 
